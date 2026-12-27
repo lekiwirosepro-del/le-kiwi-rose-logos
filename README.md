@@ -50,6 +50,16 @@ Direction reprise du logo circulaire : « LE KIWI ROSE » en capitales fines et 
 | [v3-c](logos/v3-capitales/v3-c-tenor-sans.png) | Sans serif élégant, filet vert sauge | Tenor Sans |
 | [v3-d](logos/v3-capitales/v3-d-poppins-light.png) | Géométrique léger, filet vert kiwi | Poppins Light |
 
+## V4 — Versions resserrées (`logos/v4-compact/`)
+
+Adjustements sur les versions Tenor Sans et Poppins Light : lettres du titre rapprochées,
+bloc **trait + CONCIERGERIE** resserré verticalement, trait du milieu en **vert sauge**.
+
+| Image | Style | Police |
+| --- | --- | --- |
+| [v4-a](logos/v4-compact/v4-a-tenor-sans.png) | Capitales resserrées, trait et CONCIERGERIE vert sauge | Tenor Sans |
+| [v4-b](logos/v4-compact/v4-b-poppins-light.png) | Géométrique léger, même resserrage | Poppins Light |
+
 ## Polices
 
 Toutes les polices utilisées sont des [Google Fonts](https://fonts.google.com), libres de droits
