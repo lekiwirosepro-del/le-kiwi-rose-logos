@@ -60,6 +60,18 @@ bloc **trait + CONCIERGERIE** resserré verticalement, trait du milieu en **vert
 | [v4-a](logos/v4-compact/v4-a-tenor-sans.png) | Capitales resserrées, trait et CONCIERGERIE vert sauge | Tenor Sans |
 | [v4-b](logos/v4-compact/v4-b-poppins-light.png) | Géométrique léger, même resserrage | Poppins Light |
 
+## V5 — Autres polices dans le style compact (`logos/v5-autres-polices/`)
+
+Quatre autres polices dans le même style que la V4 : capitales resserrées, trait droit vert sauge,
+CONCIERGERIE proche du trait.
+
+| Image | Style | Police |
+| --- | --- | --- |
+| [v5-a](logos/v5-autres-polices/v5-a-jost-light.png) | Géométrique type Futura | Jost Light |
+| [v5-b](logos/v5-autres-polices/v5-b-montserrat-light.png) | Classique et élégant | Montserrat Light |
+| [v5-c](logos/v5-autres-polices/v5-c-josefin-light.png) | Art-déco, proche du logo circulaire | Josefin Sans Light |
+| [v5-d](logos/v5-autres-polices/v5-d-raleway-light.png) | Élégant et frais | Raleway Light |
+
 ## Polices
 
 Toutes les polices utilisées sont des [Google Fonts](https://fonts.google.com), libres de droits
